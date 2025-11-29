@@ -89,3 +89,5 @@ enum FuelType: String, CaseIterable, Identifiable {
     }
 }
 
+
+
